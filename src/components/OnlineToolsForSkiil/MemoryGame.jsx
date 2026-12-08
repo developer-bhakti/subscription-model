@@ -99,7 +99,7 @@ export default function MemoryGame({ pairs, preview }) {
       if (secondsLeft <= 1) startPlay();
       else setSecondsLeft((s) => s - 1);
     }, 1000);
-
+ 
     return () => clearTimeout(timer);
   }, [phase, secondsLeft]);
 
